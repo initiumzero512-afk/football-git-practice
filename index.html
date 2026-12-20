@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Football Calculator</title>
+</head>
+<body>
+    <h1>Football Points Calculator</h1>
+
+    <label for="wins">Wins:</label>
+    <input type="number" id="wins" value="0" min="0">
+
+    <label for="draws">Draws:</label>
+    <input type="number" id="draws" value="0" min="0">
+
+    <button onclick="calculate()">Calculate</button>
+
+    <h2 id="result">Points: 0</h2>
+
+    <script>
+        function calculate() {
+            const wins = Number(document.getElementById("wins").value);
+            const draws = Number(document.getElementById("draws").value);
+
+            const points = wins * 3 + draws;
+
+            document.getElementById("result").innerText = `Points: ${points}`;
+        }
+    </script>
+</body>
+</html>
